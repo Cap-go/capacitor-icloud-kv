@@ -44,6 +44,7 @@ The most complete doc is available here: https://capgo.app/docs/plugins/icloud-k
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
+| v9.\*.\*       | v9.\*.\* (beta)         | Prerelease |
 | v8.\*.\*       | v8.\*.\*                | ✅          |
 
 > **Note:** The major version of this plugin follows the major version of Capacitor.
