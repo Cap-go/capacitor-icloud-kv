@@ -114,6 +114,16 @@ const { available, backend } = await ICloudKV.isAvailable();
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-native-biometric`](https://github.com/Cap-go/capacitor-native-biometric) ([docs](https://capgo.app/docs/plugins/native-biometric/)) — Small key-value app state persistence that syncs across devices and survives a new phone via iCloud KVS (iOS) and Android Backup. Use instead of local-only `capacitor-secure-storage` for non-secret settings/progress/streaks that should follow the user to a new phone.
+- [`@capgo/capacitor-secure-storage`](https://github.com/Cap-go/capacitor-secure-storage) ([docs](https://capgo.app/docs/plugins/secure-storage/)) — `capacitor-secure-storage` stores local encrypted secrets in Keychain/Keystore; `capacitor-icloud-kv` syncs small non-secret app state across devices via iCloud KVS & Android Backup.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`get(...)`](#get)
