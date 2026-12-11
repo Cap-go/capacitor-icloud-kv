@@ -112,8 +112,6 @@ await ICloudKV.addListener('change', async ({ keys }) => {
 const { available, backend } = await ICloudKV.isAvailable();
 ```
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -123,6 +121,8 @@ const { available, backend } = await ICloudKV.isAvailable();
 - [`@capgo/capacitor-secure-storage`](https://github.com/Cap-go/capacitor-secure-storage) ([docs](https://capgo.app/docs/plugins/secure-storage/)) — `capacitor-secure-storage` stores local encrypted secrets in Keychain/Keystore; `capacitor-icloud-kv` syncs small non-secret app state across devices via iCloud KVS & Android Backup.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
